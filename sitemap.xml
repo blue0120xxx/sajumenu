@@ -49,6 +49,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://sajumenu.com/guide/breakfast-menu/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://sajumenu.com/guide/christmas-party-menu/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -122,7 +128,7 @@
   </url>
   <url>
     <loc>https://sajumenu.com/guide/solo-dining-menu/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
