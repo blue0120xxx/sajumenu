@@ -11,7 +11,7 @@ test('all general recommendation surfaces use reviewed common menu names',()=>{
  for(const name of names)assert.ok(allowed.has(name),'Review availability before adding: '+name);
  for(const name of ['된장비빔국수','로제투도우펀','치폴레 웜볼 도시락','매콤 타코라이스','벽돌 치즈스틱'])assert.ok(!names.includes(name));
 });
-// 기본 5개 + 주간 트렌드 메뉴(// trend: 주석)로 한 칸에 최대 6개. 트렌드 굴국밥·꽃게탕·방어회덮밥·어묵탕·들기름막국수 + 제철 전어구이·대하구이(~11/30) 반영 후 97종(2026-11-14)
+// 기본 5개 + 주간 트렌드 메뉴(// trend: 주석)로 한 칸에 최대 6개. 트렌드 굴국밥·꽃게탕·방어회덮밥·어묵탕·들기름막국수·꼬막비빔밥·팥죽 반영, 제철 전어구이·대하구이는 11/30 만료로 삭제 → 97종(2026-12-16)
 test('each element and mood has five base meals (+ at most one trend); metadata stays complete',()=>{
  assert.equal(Object.keys(data).length,5);
  for(const group of Object.values(data)){
